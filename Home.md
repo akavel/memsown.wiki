@@ -1,3 +1,3 @@
 Welcome to the backerrs wiki!
 
-see [Ideas](Ideas)
+### SEE: [Ideas](Ideas)
