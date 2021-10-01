@@ -1,0 +1,5 @@
+ - store mp3s, FLACs, videos
+    - use some kind of "video ID" technology for "hash" (i.e. for dedupping) - but keep some metadata about which one has what bitrate/quality/etc
+ - store blogposts
+ - store bookmarks (to github, to gitlab, etc; pinboard etc.)
+    - LATER: also store page snapshots (ideally WARC, to support "distributed webarchive" etc; but possibly some alternative)
