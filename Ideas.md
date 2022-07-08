@@ -16,3 +16,9 @@
     - differentiation of inputs, with different tools attached: stylus, finger, back of stylus ("eraser")
  - LATER: wxRust2 frontend; textual frontend
  - LATER: android app with dali (possibly a rust rewrite)
+ - LATER: also store git repositories
+ - LATER: full text indexing of archived websites, see maybe:
+    - https://github.com/a5huynh/spyglass
+    - https://news.ycombinator.com/item?id=31851472
+    - https://news.ycombinator.com/item?id=30696451
+ - LATER: import from pinboard.in, Pocket, pinterest, etc.
