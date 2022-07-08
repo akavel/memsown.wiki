@@ -3,3 +3,16 @@
  - store blogposts
  - store bookmarks (to github, to gitlab, etc; pinboard etc.)
     - LATER: also store page snapshots (ideally WARC, to support "distributed webarchive" etc; but possibly some alternative)
+ - markdown outliner etc. (asciimath support [possibly via svg], inline painting akin to akkartik's lines.love, some svg support, pikchr support)
+    - export as blog, see also https://soupault.app
+    - wordstar keyboard shortcuts support
+ - gallery export, esp. on ipfs etc. similar as in catation
+ - backup backends/agents: ipfs, dat/hypercore, rpi agent
+ - talk with pinata and/or similar ipfs hosters about mutual support
+ - LATER: app similar to [Stylus Labs Write](https://www.styluslabs.com/) but with a few features I miss there:
+    - cutting through images 
+    - eraser cutting through lines (separate tool from eraser erasing whole lines)
+    - OCR
+    - differentiation of inputs, with different tools attached: stylus, finger, back of stylus ("eraser")
+ - LATER: wxRust2 frontend; textual frontend
+ - LATER: android app with dali (possibly a rust rewrite)
