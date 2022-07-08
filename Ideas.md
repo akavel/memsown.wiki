@@ -6,6 +6,8 @@
  - markdown outliner etc. (asciimath support [possibly via svg], inline painting akin to akkartik's lines.love, some svg support, pikchr support)
     - export as blog, see also https://soupault.app
     - wordstar keyboard shortcuts support
+    - automatic ToC with navigation
+    - files list, similar as in zettlr
  - gallery export, esp. on ipfs etc. similar as in catation
  - backup backends/agents: ipfs, dat/hypercore, rpi agent, torrents; what else?
  - talk with pinata and/or similar ipfs hosters about mutual support
