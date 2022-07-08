@@ -7,7 +7,7 @@
     - export as blog, see also https://soupault.app
     - wordstar keyboard shortcuts support
  - gallery export, esp. on ipfs etc. similar as in catation
- - backup backends/agents: ipfs, dat/hypercore, rpi agent
+ - backup backends/agents: ipfs, dat/hypercore, rpi agent, torrents; what else?
  - talk with pinata and/or similar ipfs hosters about mutual support
  - LATER: app similar to [Stylus Labs Write](https://www.styluslabs.com/) but with a few features I miss there:
     - cutting through images 
